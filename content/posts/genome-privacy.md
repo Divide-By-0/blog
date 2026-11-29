@@ -1,6 +1,6 @@
 ---
-title: "Genome Computer's Privacy Promises, Proven"
-date: 2026-09-26T12:00:00.000Z
+title: "Why I Sequenced My Genome with Genome Computer"
+date: 2026-01-01T12:00:00.000Z
 # NOTE: type "page" (not "posts") keeps this off the homepage post list (layouts/index.html
 # filters on Type "posts"); it is only meant to be reached from the link on /things.
 type: page
