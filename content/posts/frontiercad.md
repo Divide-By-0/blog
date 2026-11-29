@@ -3,6 +3,7 @@ title: "FrontierCAD: New Verifiers to Test Frontier Models on CAD"
 date: 2026-10-27T12:00:00.000Z
 type: posts
 draft: false
+recommended: true
 slug: "frontiercad"
 category: "10 min read"
 tags: ["external"]

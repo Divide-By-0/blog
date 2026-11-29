@@ -11,7 +11,6 @@ description: "How to verify data provenance via zk proofs of redacted emails, an
 aliases:
   - /posts/zkemail
   - /zkemail
-recommended: true
 toc: true
 ---
 
