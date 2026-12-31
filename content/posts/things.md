@@ -146,13 +146,13 @@ I also have an iPad Air + [Tablet Sleeve](https://amzn.to/3UXD3yr) for notes and
 
 # Fun
 
-**[Magic Puzzles](https://magicpuzzlecompany.com/collections/all) - $25.** I've historically hated puzzles, but I actually had fun doing one of these. There are little details hidden in the artwork and a surprise at the end.
+{{< thing-thumb "media/things/magic-puzzles-series-one.webp" >}} **[Magic Puzzles](https://magicpuzzlecompany.com/collections/all) - $25.** I've historically hated puzzles, but I actually had fun doing one of these. There are little details hidden in the artwork and a surprise at the end.
 
 {{< thing-thumb "media/things/proxmark-3-rfid-cloner.webp" >}} **[Proxmark 3 RFID Cloner](https://amzn.to/3GZSBfo) - $75.** Designed by the veritable and prolific [Samy Kamkar](https://twitter.com/samykamkar). Quick to setup and it clones basically all cards I throw at it. The popular Flipper is substantially worse at accurately cloning and emulating cards.
 
 {{< thing-thumb "media/things/glass-pixelator.webp" >}} **[Glass Pixelator](https://amzn.to/4pyqh8h) - $40**. A small piece of glass that when you look through it, pixelates naturally whatever's on the other side. You can find a cheaper [plastic one for $30 on Aliexpress](https://aliexpress.us/item/3256807302882690.html) that worked fine for me.
 
-**[Olfactory Water Bottle](https://www.amazon.com/stores/page/85422395-9165-4952-8E83-13DF62061D2C?tag=mit07-20) - $25 + $6/15L.** Emits a smell near your nose, so that it feels like you're having flavored water. Actually works well for me, but worried about how it came with heat warnings about using its plastic bottle outdoors.
+{{< thing-thumb "media/things/air-up.webp" >}} **[Olfactory Water Bottle](https://www.amazon.com/stores/page/85422395-9165-4952-8E83-13DF62061D2C?tag=mit07-20) - $25 + $6/15L.** Emits a smell near your nose, so that it feels like you're having flavored water. Actually works well for me, but worried about how it came with heat warnings about using its plastic bottle outdoors.
 
 {{< thing-thumb "media/things/rfid-ring.webp" >}} **[RFID Ring](https://amzn.to/3AhjojO) - $30.** Clone any card onto this, then just tap with your finger to use it. Rumor is Oura Gen 4 will have this.
 
@@ -230,15 +230,15 @@ I have various smaller bash settings, brew packages, and Chrome experimental fla
 
 # Small PC Build
 
-{{< thing-thumb "media/things/32gb-ddr5-ram.webp" >}} **[32GB DDR5 RAM](https://amzn.to/41ISugm) - $80.** Standard RAM.
+**[32GB DDR5 RAM](https://amzn.to/41ISugm) - $80.** Standard RAM.
 
-{{< thing-thumb "media/things/mini-itx-motherboard.webp" >}} **[Mini ITX Motherboard](https://amzn.to/3GWQ7OL) - $200.** This is what will determine if you have a small (ITX), medium (ATX) or big PC.
+**[Mini ITX Motherboard](https://amzn.to/3GWQ7OL) - $200.** This is what will determine if you have a small (ITX), medium (ATX) or big PC.
 
-{{< thing-thumb "media/things/sf750-power-supply.webp" >}} **[SF750 Power Supply](https://amzn.to/41ovLXd) - $165.** Enough to comfortably run a high end GPU with everything else.
+**[SF750 Power Supply](https://amzn.to/41ovLXd) - $165.** Enough to comfortably run a high end GPU with everything else.
 
-{{< thing-thumb "media/things/i5-12400f-ibm-cpu.webp" >}} **[i5 12400F IBM CPU](https://amzn.to/3MXDiI3) - $160.** You are optimizing for heat; the bigger and later gen CPUs run hotter, and this is extremely fast, better than lower tier i7s, and doesn't need any extra cooling.
+**[i5 12400F IBM CPU](https://amzn.to/3MXDiI3) - $160.** You are optimizing for heat; the bigger and later gen CPUs run hotter, and this is extremely fast, better than lower tier i7s, and doesn't need any extra cooling.
 
-{{< thing-thumb "media/things/2tb-nvme.webp" >}} **[2TB NVMe](https://amzn.to/3LkgG3j) - $140.** Fast and cheap SSD that directly attaches to your motherboard.
+**[2TB NVMe](https://amzn.to/3LkgG3j) - $140.** Fast and cheap SSD that directly attaches to your motherboard.
 
 I also use a 4070 Super and a Dan A4 Case. [Build video and more detailed part breakdowns here](https://docs.google.com/document/d/1eNvCDBKa5C32xioyYf02mZgIgCG_GFZHWnw0rGWRPzs/edit).
 

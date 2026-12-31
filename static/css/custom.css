@@ -594,7 +594,7 @@ body::-webkit-scrollbar-corner {
 
 /* Keep Things entries aligned beside their small thumbnails. */
 article p:has(> .thing-thumb) {
-    --thing-thumb-size: clamp(2.5rem, 6vw, 3rem);
+    --thing-thumb-size: 3lh;
     position: relative;
     padding-inline-start: calc(var(--thing-thumb-size) + 0.75rem);
     min-block-size: var(--thing-thumb-size);
@@ -603,7 +603,7 @@ article p:has(> .thing-thumb) {
 article p > .thing-thumb {
     position: absolute;
     inset-inline-start: 0;
-    inset-block-start: 0.125rem;
+    inset-block-start: 0;
     inline-size: var(--thing-thumb-size);
     block-size: var(--thing-thumb-size);
     margin: 0;
