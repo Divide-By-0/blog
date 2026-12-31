@@ -89,7 +89,7 @@ This alive document will be updated every time I buy something incredible or use
 
 {{< thing-thumb "media/things/genome-computer.webp" >}} **[Genome Computer](https://genome.computer/) - $599.** I picked them for whole genome sequencing because of how they handle privacy. I asked them what happens to my sample and who gets to see my DNA, and [put their replies here](/genome-privacy/).
 
-{{< thing-thumb "media/things/gi-map.webp" >}} **[GI-MAP](https://www.diagnosticsolutionslab.com/tests/gi-map).** You send in a stool sample and get back a breakdown of which microbes they found and how much of each. Here's [a sample report](https://www.diagnosticsolutionslab.com/assets/documents/gi-map-sample-report.pdf).
+{{< thing-thumb "media/things/gi-map.webp" >}} **[GI-MAP](https://www.diagnosticsolutionslab.com/tests/gi-map).** You send in a stool sample and get back a breakdown of which microbes they found and how much of each. The lab calls it the [gold standard for functional stool testing](https://www.evexiadiagnostics.com/blog-posts/why-clinicians-trust-gi-map-to-optimize-clinical-outcomes---the-power-of-qpcr-precision-and-comprehensive-assessment). Here's [a sample report](https://www.diagnosticsolutionslab.com/assets/documents/gi-map-sample-report.pdf).
 
 {{< thing-thumb "media/things/hiccaway.webp" >}} **[HiccAway](https://www.amazon.com/dp/B08C1Y3GRC?tag=mit07-20) - $21.** A straw for hiccups. The hole at the bottom is tiny, so you have to suck surprisingly hard to get a sip of water.
 
@@ -165,9 +165,11 @@ I also have an iPad Air + [Tablet Sleeve](https://amzn.to/3UXD3yr) for notes and
 
 {{< thing-thumb "media/things/rfid-ring.webp" >}} **[RFID Ring](https://amzn.to/3AhjojO) - $30.** Clone any card onto this, then just tap with your finger to use it. Rumor is Oura Gen 4 will have this.
 
-**[Colored Flame Birthday Candles](https://amzn.to/41qsCGh) - $7.** Cheap, simple, and cool on birthdays. You can also get [them for bonfires](https://amzn.to/4c5uZDx).
+{{< thing-thumb "media/things/pebble-index-01.webp" >}} **[Pebble Index 01 Ring](https://repebble.com/index) - $99.** I hold down the button and talk into the ring to take notes. It's ugly and the transcription is so-so, but it's the best of the note-taking rings.
 
-**[Joycon Controller Grips](https://amzn.to/3AgnbO9)- $10.** Turn each Nintendo Switch joycon into a mini controller for cheap.
+{{< thing-thumb "media/things/colored-flame-birthday-candles.webp" >}} **[Colored Flame Birthday Candles](https://amzn.to/41qsCGh) - $7.** Cheap, simple, and cool on birthdays. You can also get [them for bonfires](https://amzn.to/4c5uZDx).
+
+{{< thing-thumb "media/things/joycon-controller-grips.webp" >}} **[Joycon Controller Grips](https://amzn.to/3AgnbO9)- $10.** Turn each Nintendo Switch joycon into a mini controller for cheap.
 
 {{< thing-thumb "media/things/stained-glass-umbrella.webp" >}} **[Stained Glass Umbrella](https://amzn.to/4cpQsa9) - $20.** Makes a cool pattern in light sun.
 
