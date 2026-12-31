@@ -93,7 +93,9 @@ This alive document will be updated every time I buy something incredible or use
 
 {{< thing-thumb "media/things/hiccaway.webp" >}} **[HiccAway](https://www.amazon.com/dp/B08C1Y3GRC?tag=mit07-20) - $21.** A straw for hiccups. The hole at the bottom is tiny, so you have to suck surprisingly hard to get a sip of water.
 
-I also use Omega 3 + Vitamin D each morning, Magnesium Glycinate each night (it helps me sleep ~30 min less per night roughly), and dissolvable Psyllium Husk ideally daily to help with fiber for cholesterol and gut health. I use Cookunity for meal delivery but I've heard Locale is better and will switch to it soon.
+{{< thing-thumb "media/things/psyllium-husk-granules.webp" >}} **[Psyllium Husk Granules](https://link.amazon/B04VE087a) - $39 for 30 sticks.** I try to take these daily to get more fiber in my diet, mostly for cholesterol and gut health.
+
+I also use Omega 3 + Vitamin D each morning and Magnesium Glycinate each night (it helps me sleep ~30 min less per night roughly). I use Cookunity for meal delivery but I've heard Locale is better and will switch to it soon.
 
 # Sleep
 
@@ -185,11 +187,11 @@ I also have an iPad Air + [Tablet Sleeve](https://amzn.to/3UXD3yr) for notes and
 
 {{< thing-thumb "media/things/uv-coverage-mirror.webp" >}} **[UV Coverage Mirror](https://amzn.to/4itKrNS) - $40.** Use to see where UV damage on your skin is (only if you have light skin) and if you applied sunscreen well enough.
 
-My favorite board games are [Decrypto](https://amzn.to/3uAHQ04) (a word game that's about communication, that's way deeper than Codenames), Smallworld (vaguely like Risk, but way more dynamic and fun), [Cascadia](https://amzn.to/48j0eIL) (a surprisingly complex wildlife placing game), and Hanabi (team communication game). Fort is also great. I've been recommended Paleo, Terraforming Mars, Forbidden Desert, and 7 Wonders but haven't tried them.
+My favorite board games are [Decrypto](https://amzn.to/3uAHQ04) (a word game that's about communication, that's way deeper than Codenames), Smallworld (vaguely like Risk, but way more dynamic and fun), [Cascadia](https://amzn.to/48j0eIL) (a surprisingly complex wildlife placing game), and Hanabi (team communication game). Fort is also great. I like Lost Ruins of Arnak and The Quacks of Quedlinburg too.
 
 # Clothing
 
-**[Vogmask Face Masks](https://www.vogmask.com/) - $20**. [Aaron Collins independently tested](https://docs.google.com/spreadsheets/d/1M0mdNLpTWEGcluK6hh5LjjcFixwmOG853Ff45d3O-L0/edit#gid=1976839763) thousands of face masks for filtration and comfort, and Vogmask is the best filtering cloth mask by a huge margin. Designed by burners for the Burning Man dust, it also maintains high filtration for a few washes. I used to recommend the Enro but it did very poorly on this independent testing. I use it in any place with asbestos risk as well; it's not a cure-all but it's better than any other mask for that.
+{{< thing-thumb "media/things/vogmask.webp" >}} **[Vogmask Face Masks](https://www.vogmask.com/) - $20**. [Aaron Collins independently tested](https://docs.google.com/spreadsheets/d/1M0mdNLpTWEGcluK6hh5LjjcFixwmOG853Ff45d3O-L0/edit#gid=1976839763) thousands of face masks for filtration and comfort, and Vogmask is the best filtering cloth mask by a huge margin. Designed by burners for the Burning Man dust, it also maintains high filtration for a few washes. I used to recommend the Enro but it did very poorly on this independent testing. I use it in any place with asbestos risk as well; it's not a cure-all but it's better than any other mask for that.
 
 {{< thing-thumb "media/things/lactose-intolerance-fart-stopping-underwear.webp" >}} **[Lactose Intolerance Fart Stopping Underwear](https://amzn.to/42Nkm5O) or [Shreddies](https://www.shreddiesusa.com/products/mens-activated-carbon-hipster-underwear) - $50**. These make lactose intolerance farts way less intense for others around me, but I found that the separate filters are more effective than the built-in filters. The Shreddies have a custom pocket so I can remove the filter when I wash it. I recommend to wear another pair of underwear inside so you don't dirty the filters.
 
