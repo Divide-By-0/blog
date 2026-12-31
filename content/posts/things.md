@@ -93,7 +93,9 @@ This alive document will be updated every time I buy something incredible or use
 
 {{< thing-thumb "media/things/hiccaway.webp" >}} **[HiccAway](https://www.amazon.com/dp/B08C1Y3GRC?tag=mit07-20) - $21.** A straw for hiccups. The hole at the bottom is tiny, so you have to suck surprisingly hard to get a sip of water.
 
-I also use Omega 3 + Vitamin D each morning, Magnesium Glycinate each night (it helps me sleep ~30 min less per night roughly), and dissolvable Psyllium Husk ideally daily to help with fiber for cholesterol and gut health. I use Cookunity for meal delivery but I've heard Locale is better and will switch to it soon.
+**[Psyllium Husk Granules](https://www.amazon.com/s?k=psyllium+husk+granules&tag=mit07-20).** I try to take these daily to get more fiber in my diet, mostly for cholesterol and gut health.
+
+I also use Omega 3 + Vitamin D each morning and Magnesium Glycinate each night (it helps me sleep ~30 min less per night roughly). I use Cookunity for meal delivery but I've heard Locale is better and will switch to it soon.
 
 # Sleep
 
