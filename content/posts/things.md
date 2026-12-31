@@ -91,6 +91,8 @@ This alive document will be updated every time I buy something incredible or use
 
 {{< thing-thumb "media/things/gi-map.webp" >}} **[GI-MAP](https://www.diagnosticsolutionslab.com/tests/gi-map).** You send in a stool sample and get back a breakdown of which microbes they found and how much of each. Here's [a sample report](https://www.diagnosticsolutionslab.com/assets/documents/gi-map-sample-report.pdf).
 
+{{< thing-thumb "media/things/hiccaway.webp" >}} **[HiccAway](https://www.amazon.com/dp/B08C1Y3GRC?tag=mit07-20) - $21.** A straw for hiccups. The hole at the bottom is tiny, so you have to suck surprisingly hard to get a sip of water.
+
 I also use Omega 3 + Vitamin D each morning, Magnesium Glycinate each night (it helps me sleep ~30 min less per night roughly), and dissolvable Psyllium Husk ideally daily to help with fiber for cholesterol and gut health. I use Cookunity for meal delivery but I've heard Locale is better and will switch to it soon.
 
 # Sleep
@@ -220,10 +222,6 @@ Favorite brands include ASOS Collusion, AliExpress finds, and Emma Atterbury's h
 **[Get Off Those Sites](https://github.com/grimsteel/get-off-those-sites)**: You predict the expected time on your site and it'll turn it black and white after that time, and also log the actual amount of time that you spend on that site.
 
 **[Tactiq](https://app.tactiq.io/x/u/l/58GTBrrWR3ZnGaDShD6N)**: Takes automatic transcripts of any Google Meet or Zoom meeting in browser along with AI actionables and summaries. No weird agent joins your calls or calendar meetings, it just messages the chat and is fully in the background.
-
-**[ShareGPT](https://sharegpt.com/)**: Share your ChatGPT conversations.
-
-**[My List of Software Ideas](https://aayushg.com/ideas)**: I put all my extra software ideas here, and currently pay bounties on each one from old internship money. Help donate to it via Github Sponsors or Venmo me! About 15/100 have been built so far.
 
 I enable these chrome flags to name windows, fill PDF forms, and save passwords with two phase login.
 
