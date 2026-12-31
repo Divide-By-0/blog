@@ -21,6 +21,7 @@ This alive document will be updated every time I buy something incredible or use
 [Household](#household)
 [Bathroom](#bathroom)
 [Kitchen](#kitchen)
+[Health](#health)
 [Clothing](#clothing)
 [Sleep](#sleep)
 [Backpack](#backpack)
@@ -83,6 +84,12 @@ This alive document will be updated every time I buy something incredible or use
 {{< thing-thumb "media/things/wilde-chips.webp" >}} **[Wilde Chips](https://amzn.to/3KAjBqQ) - $6.** These are made with chicken not potatos, and so have a great taste and insane macros on protein.
 
 {{< thing-thumb "media/things/brita-longlast-filters.webp" >}} **[Brita Longlast Filters](https://amzn.to/4esWjNJ) - $35 for 2**. Little known scam is that the white Brita filters are just for taste and only filter microplastics not metals, you need to get the blue ones. Lab testing report explained [here](https://www.nytimes.com/wirecutter/reviews/best-water-filter-pitcher/).
+
+# Health
+
+{{< thing-thumb "media/things/genome-computer.webp" >}} **[Genome Computer](https://genome.computer/) - $599.** I picked them for whole genome sequencing because of how they handle privacy. I asked them what happens to my sample and who gets to see my DNA, and [put their replies here](/genome-privacy/).
+
+{{< thing-thumb "media/things/gi-map.webp" >}} **[GI-MAP](https://www.diagnosticsolutionslab.com/tests/gi-map).** You send in a stool sample and get back a breakdown of which microbes they found and how much of each. Here's [a sample report](https://www.diagnosticsolutionslab.com/assets/documents/gi-map-sample-report.pdf).
 
 I also use Omega 3 + Vitamin D each morning, Magnesium Glycinate each night (it helps me sleep ~30 min less per night roughly), and dissolvable Psyllium Husk ideally daily to help with fiber for cholesterol and gut health. I use Cookunity for meal delivery but I've heard Locale is better and will switch to it soon.
 
