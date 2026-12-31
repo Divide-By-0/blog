@@ -34,11 +34,11 @@ This alive document will be updated every time I buy something incredible or use
 
 {{< thing-thumb "media/things/heated-mosquito-bite-healer.webp" >}} **[Heated Mosquito Bite Healer](https://amzn.to/3UgowPh) - $25.** This is probably the only mosquito treatment that works for me -- it just applies extremely strong heat briefly, which seems to denature the protein in mosquito saliva and stops the itch.
 
-**[Candle Warming Lamp](https://amzn.to/3UekNBL) - $15.** Makes candles last a lot longer, but keeps the scent just as strong without any harmful VOCs from the smoke.
+{{< thing-thumb "media/things/candle-warming-lamp.webp" >}} **[Candle Warming Lamp](https://amzn.to/3UekNBL) - $15.** Makes candles last a lot longer, but keeps the scent just as strong without any harmful VOCs from the smoke.
 
 {{< thing-thumb "media/things/molly-s-suds-laundry-detergent.webp" >}} **[Molly's Suds Laundry Detergent](https://amzn.to/3oznUYk) - $20.** Cheaper than tide pods, and uses cleaner ingredients without any noticable quality difference. Since I'm worried about [normal detergent having caused allergies](https://pubmed.ncbi.nlm.nih.gov/35899466/), I decided to move away from standard harsh detergent ingredients.
 
-**[Chromecast](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313&_nkw=chromecast&_sacat=0) - $30**. Only really useful to keep TV on ambient mode, flipping through Google Photos albums of me and all of my friends.
+{{< thing-thumb "media/things/chromecast.webp" >}} **[Chromecast](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2047675.m570.l1313&_nkw=chromecast&_sacat=0) - $30**. Only really useful to keep TV on ambient mode, flipping through Google Photos albums of me and all of my friends.
 
 {{< thing-thumb "media/things/straight-pull-up-bar.webp" >}} **[Straight Pull Up Bar](https://amzn.to/3uCYvAe) - $25**. I didn't believe this stayed up, then used it myself and was convinced. Unlike the around-the-doorframe ones that might not find a good hook, this one fits in every single doorframe and works very well (though slightly damages the paint, same as any other pullup bar).
 
@@ -54,11 +54,11 @@ This alive document will be updated every time I buy something incredible or use
 
 {{< thing-thumb "media/things/aleavia-body-lotion.webp" >}} **[Aleavia Body Lotion](https://www.aleavia.com/products/unscented-prebiotic-lotion-12-oz) - $25.** Most body lotion damages your skin microbiome, but this one has a very short natural ingredients list and [claims](https://chatgpt.com/share/692e90c8-d978-800e-bf7a-0c7b18dce307) to damage the microbiome less. Cerave is also decent, but has a worse smell and feel.
 
-**[The Softest Bathroom Mats](https://amzn.to/40pgfcg) - $20.** High pile and insanely soft and plush.
+{{< thing-thumb "media/things/the-softest-bathroom-mats.webp" >}} **[The Softest Bathroom Mats](https://amzn.to/40pgfcg) - $20.** High pile and insanely soft and plush.
 
 {{< thing-thumb "media/things/revita-shampoo-and-conditioner.webp" >}} **[Revita Shampoo and Conditioner](https://www.amazon.com/dp/B00W2OXT1O?tag=mit07-20) - $62.** For hair loss.
 
-**[Stannous Fluoride Toothpaste](https://amzn.to/3WQULox) - $15**. Stannous flouride and hydroxyapatite has repeatedly [been shown](https://now.tufts.edu/2013/03/20/other-fluoride-benefits-stannous-fluoride) to be more effective than normal toothpaste at cavity prevention. This Crest toothpaste is basically the same price and texture so should be a no-brainer toothpaste replacement. Thanks to [Rob Wiblin for the rec](https://medium.com/@robertwiblin/things-i-recommend-you-buy-and-use-rob-edition-1d7b2ce27d68).
+{{< thing-thumb "media/things/stannous-fluoride-toothpaste.webp" >}} **[Stannous Fluoride Toothpaste](https://amzn.to/3WQULox) - $15**. Stannous flouride and hydroxyapatite has repeatedly [been shown](https://now.tufts.edu/2013/03/20/other-fluoride-benefits-stannous-fluoride) to be more effective than normal toothpaste at cavity prevention. This Crest toothpaste is basically the same price and texture so should be a no-brainer toothpaste replacement. Thanks to [Rob Wiblin for the rec](https://medium.com/@robertwiblin/things-i-recommend-you-buy-and-use-rob-edition-1d7b2ce27d68).
 
 {{< thing-thumb "media/things/travel-toiletry-kit.webp" >}} **[Travel Toiletry Kit](https://amzn.to/40ulyHn) - $15 or [Small Bottles](https://amzn.to/41sF48x) - $6.** I dump shampoo/conditioner/bodywash in here before I travel, since I prefer to use my own.
 
@@ -66,19 +66,21 @@ This alive document will be updated every time I buy something incredible or use
 
 # Kitchen
 
+{{< thing-thumb "media/things/rolled-ice-cream-maker.webp" >}} **[Rolled Ice Cream Maker](https://www.vevor.com/soft-serve-ice-cream-machines-c_10720/vevor-fried-ice-cream-roll-machine-11-x-9-5-stir-fried-ice-cream-pan-stainless-steel-rolled-ice-cream-maker-with-compressor-and-2-scrapers-for-making-ice-cream-frozen-yogurt-ice-cream-rolls-p_010700332920) - $67 used.** I got the VEVOR one on eBay. You spread the ice cream mix really thin on the cold plate and scrape it up into little rolls.
+
 {{< thing-thumb "media/things/clear-whey.webp" >}} **[Clear Whey](https://amzn.to/3VJgZZW) - $44.** Released on the market just this year (and invented ~4 years ago), this clear whey perfectly dissolves into water and has very little taste (a tinge of sour, but nowhere near as strong or thick as whey). Incredible.
 
-**[Kitchen Torch](https://amzn.to/3UWvcBy) - $15, + [Fuel](https://amzn.to/4qmAVPB) - $7.** Way more fun than a lighter or matchbox for all things fire. The [Hacksmith minisaber](https://hacksmith.store/en-us/products/hacksmith-mini-saber-gen-1) also works here if you want to shell out an additional $30 for better aesthetics.
+{{< thing-thumb "media/things/kitchen-torch.webp" >}} **[Kitchen Torch](https://amzn.to/3UWvcBy) - $15, + [Fuel](https://amzn.to/4qmAVPB) - $7.** Way more fun than a lighter or matchbox for all things fire. The [Hacksmith minisaber](https://hacksmith.store/en-us/products/hacksmith-mini-saber-gen-1) also works here if you want to shell out an additional $30 for better aesthetics.
 
-**[Water Bottle Cleaning Tablets](https://amzn.to/3An9LQh) - $8.** Put into your water bottle for 15 min to clean out the gunk.
+{{< thing-thumb "media/things/water-bottle-cleaning-tablets.webp" >}} **[Water Bottle Cleaning Tablets](https://amzn.to/3An9LQh) - $8.** Put into your water bottle for 15 min to clean out the gunk.
 
-**[Electric Dish Wand](https://amzn.to/4ctvhEl) - $15.** Makes it fun to handwash the dishes before putting them in the dishwasher. I previously recommended a [$4 handheld dishwand](https://amzn.to/3KYDxQm).
+{{< thing-thumb "media/things/electric-dish-wand.webp" >}} **[Electric Dish Wand](https://amzn.to/4ctvhEl) - $15.** Makes it fun to handwash the dishes before putting them in the dishwasher. I previously recommended a [$4 handheld dishwand](https://amzn.to/3KYDxQm).
 
 {{< thing-thumb "media/things/gooseneck-kettle.webp" >}} **[Gooseneck Kettle](https://amzn.to/4etzTw0) - $35**. All-metal kettle that sparks joy (we hate microplastics).
 
 {{< thing-thumb "media/things/ramen-bowls.webp" >}} **[Ramen Bowls](https://amzn.to/3AeNuEo) - $40.** Sparks joy, useful for most soupy foods.
 
-**[Wilde Chips](https://amzn.to/3KAjBqQ) - $6.** These are made with chicken not potatos, and so have a great taste and insane macros on protein.
+{{< thing-thumb "media/things/wilde-chips.webp" >}} **[Wilde Chips](https://amzn.to/3KAjBqQ) - $6.** These are made with chicken not potatos, and so have a great taste and insane macros on protein.
 
 {{< thing-thumb "media/things/brita-longlast-filters.webp" >}} **[Brita Longlast Filters](https://amzn.to/4esWjNJ) - $35 for 2**. Little known scam is that the white Brita filters are just for taste and only filter microplastics not metals, you need to get the blue ones. Lab testing report explained [here](https://www.nytimes.com/wirecutter/reviews/best-water-filter-pitcher/).
 
@@ -86,9 +88,9 @@ I also use Omega 3 + Vitamin D each morning, Magnesium Glycinate each night (it 
 
 # Sleep
 
-**[Oura Ring Gen 3](https://ouraring.com) - $300 new or ~$75 used, + $72/year.** I bought the Oura to feel comfortable consuming caffeine; I don't want to lose access to my own body's tiredness signals, but Oura's recommendations for sleep substitute them well. Oura's sleep staging is research-level accurate. My one issue is I wish their timezone tracking was better; it often screws up data when flying, which is when I most want the data. I'd recommend to get a used Gen 3 off of eBay for ~$75; Gen 4 has marginal improvements. The Superhuman Air has poor quality data and terrible reviews on Reddit and I wouldn't recommend it. Additional notes in footnotes[^1].
+{{< thing-thumb "media/things/oura-ring-gen-3.webp" >}} **[Oura Ring Gen 3](https://ouraring.com) - $300 new or ~$75 used, + $72/year.** I bought the Oura to feel comfortable consuming caffeine; I don't want to lose access to my own body's tiredness signals, but Oura's recommendations for sleep substitute them well. Oura's sleep staging is research-level accurate. My one issue is I wish their timezone tracking was better; it often screws up data when flying, which is when I most want the data. I'd recommend to get a used Gen 3 off of eBay for ~$75; Gen 4 has marginal improvements. The Superhuman Air has poor quality data and terrible reviews on Reddit and I wouldn't recommend it. Additional notes in footnotes[^1].
 
-**[Super Soft Sleep Mask](https://amzn.to/3KrjYUw) - $20.** I've used dozens of different sleep masks and these are the best combination of soft + blackout.
+{{< thing-thumb "media/things/super-soft-sleep-mask.webp" >}} **[Super Soft Sleep Mask](https://amzn.to/3KrjYUw) - $20.** I've used dozens of different sleep masks and these are the best combination of soft + blackout.
 
 {{< thing-thumb "media/things/mattress-protector.webp" >}} **[Mattress Protector](https://amzn.to/3VvjXQT) - $20**: Waterproof cover between you and the mattress.
 
@@ -106,7 +108,7 @@ I also use Omega 3 + Vitamin D each morning, Magnesium Glycinate each night (it 
 
 {{< thing-thumb "media/things/laptop-phone-charging-brick-that-stores-power.webp" >}} **[Laptop + Phone Charging Brick that Stores Power](https://amzn.to/4oLqXpm) - $70**. This is pricier than other USB-C/USB to wall outlets, but is my FAVORITE -- it charges itself while its in the wall, so you can keep using it even without an outlet around! Outputs 65W to quickly charge a Mac as well (but only charges fast when it's plugged in). Original rec from [Andrew Connor](https://andrewconner.com/things/).
 
-**[Osprey Talon 22](https://www.rei.com/product/237541/osprey-talon-22-pack-mens?related-style-id=177573) - $160.** Backpacking backpack that I use everyday. It has a few key straps that make the weight feel a lot lighter, especially above-the-shoulder and hip straps that make the weight fall on your hips and chest, not back. One disadvantage is that there's no dedicated laptop pocket, so I use a [tablet sleeve](https://amzn.to/3UXD3yr) to separate it from my other things.
+{{< thing-thumb "media/things/osprey-talon-22.webp" >}} **[Osprey Talon 22](https://www.rei.com/product/237541/osprey-talon-22-pack-mens?related-style-id=177573) - $160.** Backpacking backpack that I use everyday. It has a few key straps that make the weight feel a lot lighter, especially above-the-shoulder and hip straps that make the weight fall on your hips and chest, not back. One disadvantage is that there's no dedicated laptop pocket, so I use a [tablet sleeve](https://amzn.to/3UXD3yr) to separate it from my other things.
 
 {{< thing-thumb "media/things/portable-credit-card-charger.webp" >}} **[Portable Credit Card Charger](https://amzn.to/3rqBVcz) - $60**. This is about 3 credit cards thick, and so fits in my wallet and charges my phone to 30% pretty quick. Useful backup to always have around.
 
@@ -114,15 +116,15 @@ I also use Omega 3 + Vitamin D each morning, Magnesium Glycinate each night (it 
 
 {{< thing-thumb "media/things/90-prism-glasses.webp" >}} **[90° Prism Glasses](https://amzn.to/45rJLC4) - $15**. Let you look forwards and see downwards, making using your phone much less taxing on your neck.
 
-**[Mini Sim + Cable Box](https://amzn.to/40sX8Ov) - $10.** Has a SIM switcher, and small adapters nicely laid out. I carry this with a few USB to USB C adapters seperately.
+{{< thing-thumb "media/things/mini-sim-cable-box.webp" >}} **[Mini Sim + Cable Box](https://amzn.to/40sX8Ov) - $10.** Has a SIM switcher, and small adapters nicely laid out. I carry this with a few USB to USB C adapters seperately.
 
 {{< thing-thumb "media/things/contoured-ear-plugs.webp" >}} **[Contoured Ear Plugs](https://amzn.to/3KUaSMu) - $18.** Normal earplugs don't fit me that well and usually fall out when I sleep. These don't, are super cheap, and are softer than normal earplugs. I stopped needing melatonin to sleep after starting to use these.
 
-**[Beaded Laptop Wrist Rest](https://amzn.to/3KUfsdA) - $20.** More comfortable for wrists on laptop + useful for carpal tunnel (before I cured myself with Sarno), and now I can't type without them.
+{{< thing-thumb "media/things/beaded-laptop-wrist-rest.webp" >}} **[Beaded Laptop Wrist Rest](https://amzn.to/3KUfsdA) - $20.** More comfortable for wrists on laptop + useful for carpal tunnel (before I cured myself with Sarno), and now I can't type without them.
 
-**[Cheap Apple Pencil 2](https://amzn.to/4rRai6M) - $25.** You give up variable pressure detection but and pay 5x less, still magnetically charges. Useful as a backup for my iPad.
+{{< thing-thumb "media/things/cheap-apple-pencil-2.webp" >}} **[Cheap Apple Pencil 2](https://amzn.to/4rRai6M) - $25.** You give up variable pressure detection but and pay 5x less, still magnetically charges. Useful as a backup for my iPad.
 
-**[Bose 700 Noise Cancelling Headphones](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313.TR12.TRC2.A0.H0.Xlaptop+stand.TRS0&_nkw=bose+700&_sacat=0) - $200.** Can pair to my phone and laptop at once, USB-C charging, excellent active noise cancellation. The one issue is that on-headphone taps are sometimes either too sensitive or not sensitive enough, but I don't use them much anyways. Bought on eBay for a 66% discount, I love the Eclipse colorway.
+{{< thing-thumb "media/things/bose-700-noise-cancelling-headphones.webp" >}} **[Bose 700 Noise Cancelling Headphones](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313.TR12.TRC2.A0.H0.Xlaptop+stand.TRS0&_nkw=bose+700&_sacat=0) - $200.** Can pair to my phone and laptop at once, USB-C charging, excellent active noise cancellation. The one issue is that on-headphone taps are sometimes either too sensitive or not sensitive enough, but I don't use them much anyways. Bought on eBay for a 66% discount, I love the Eclipse colorway.
 
 {{< thing-thumb "media/things/airtag-card-holder.webp" >}} **[Airtag Card Holder](https://amzn.to/3I3ENk6) - $8**. Shaped like a card, with a circle in the middle to hold airtags. I use it to ensure airtags don't fall out of my passport cover and are easier to locate in my wallet + backpack.
 
@@ -132,15 +134,15 @@ I also have an iPad Air + [Tablet Sleeve](https://amzn.to/3UXD3yr) for notes and
 
 # Travel
 
-**[Portable Stool](https://amzn.to/3BNVeS1) - $18**. Fits in a large pocket or under your jacket, and folds out into a full stool that is very useful at concerts, in trains, or any other useful long travel where you might want to sit.
+{{< thing-thumb "media/things/portable-stool.webp" >}} **[Portable Stool](https://amzn.to/3BNVeS1) - $18**. Fits in a large pocket or under your jacket, and folds out into a full stool that is very useful at concerts, in trains, or any other useful long travel where you might want to sit.
 
-**[Portable Jump Starter](https://amzn.to/4e83s4V) - $20.** I keep this in my car trunk for in case I need to jump start my car, and also to charge my phone/laptop if I'm in a pinch.
+{{< thing-thumb "media/things/portable-jump-starter.webp" >}} **[Portable Jump Starter](https://amzn.to/4e83s4V) - $20.** I keep this in my car trunk for in case I need to jump start my car, and also to charge my phone/laptop if I'm in a pinch.
 
 {{< thing-thumb "media/things/foldable-bed-mosquito-net.webp" >}} **[Foldable Bed Mosquito Net](https://amzn.to/48ea9kz) - $35.** Goes over your bed, and you sleep inside -- mosquitos can't get you at night, and when you wake up they will all be on the surface and you can eliminate them from inside. Also folds to be roughly the size of a single pair of pants.
 
-**[Car Phone Charging Mount](https://amzn.to/3Yt5Luv) - $20.** Goes on your car AC vent, and the USB port plugs into the mount itself so that your phone can wirelessly charge; no more fiddling with wires when driving.
+{{< thing-thumb "media/things/car-phone-charging-mount.webp" >}} **[Car Phone Charging Mount](https://amzn.to/3Yt5Luv) - $20.** Goes on your car AC vent, and the USB port plugs into the mount itself so that your phone can wirelessly charge; no more fiddling with wires when driving.
 
-**[Switch-compatible USB-C <> HDMI/USB/Ethernet Adapter](https://amzn.to/3O4gjNY) - $20.** This hub for your Mac also doubles as a dockless way to mirror a Nintendo Switch to a projector without a dock (which isn't possible with most adapters, because it needs to support specific software). Someone in the commends say you have to flash new firmware for the latest Switch 2 version from runtogol > Support on Windows, but I expect this to be fixed soon.
+{{< thing-thumb "media/things/switch-compatible-usb-c-hdmi-usb-ethernet-adapter.webp" >}} **[Switch-compatible USB-C <> HDMI/USB/Ethernet Adapter](https://amzn.to/3O4gjNY) - $20.** This hub for your Mac also doubles as a dockless way to mirror a Nintendo Switch to a projector without a dock (which isn't possible with most adapters, because it needs to support specific software). Someone in the commends say you have to flash new firmware for the latest Switch 2 version from runtogol > Support on Windows, but I expect this to be fixed soon.
 
 # Fun
 
@@ -148,7 +150,7 @@ I also have an iPad Air + [Tablet Sleeve](https://amzn.to/3UXD3yr) for notes and
 
 {{< thing-thumb "media/things/proxmark-3-rfid-cloner.webp" >}} **[Proxmark 3 RFID Cloner](https://amzn.to/3GZSBfo) - $75.** Designed by the veritable and prolific [Samy Kamkar](https://twitter.com/samykamkar). Quick to setup and it clones basically all cards I throw at it. The popular Flipper is substantially worse at accurately cloning and emulating cards.
 
-**[Glass Pixelator](https://amzn.to/4pyqh8h) - $40**. A small piece of glass that when you look through it, pixelates naturally whatever's on the other side. You can find a cheaper [plastic one for $30 on Aliexpress](https://aliexpress.us/item/3256807302882690.html) that worked fine for me.
+{{< thing-thumb "media/things/glass-pixelator.webp" >}} **[Glass Pixelator](https://amzn.to/4pyqh8h) - $40**. A small piece of glass that when you look through it, pixelates naturally whatever's on the other side. You can find a cheaper [plastic one for $30 on Aliexpress](https://aliexpress.us/item/3256807302882690.html) that worked fine for me.
 
 **[Olfactory Water Bottle](https://www.amazon.com/stores/page/85422395-9165-4952-8E83-13DF62061D2C?tag=mit07-20) - $25 + $6/15L.** Emits a smell near your nose, so that it feels like you're having flavored water. Actually works well for me, but worried about how it came with heat warnings about using its plastic bottle outdoors.
 
@@ -158,9 +160,9 @@ I also have an iPad Air + [Tablet Sleeve](https://amzn.to/3UXD3yr) for notes and
 
 **[Joycon Controller Grips](https://amzn.to/3AgnbO9)- $10.** Turn each Nintendo Switch joycon into a mini controller for cheap.
 
-**[Stained Glass Umbrella](https://amzn.to/4cpQsa9) - $20.** Makes a cool pattern in light sun.
+{{< thing-thumb "media/things/stained-glass-umbrella.webp" >}} **[Stained Glass Umbrella](https://amzn.to/4cpQsa9) - $20.** Makes a cool pattern in light sun.
 
-**[Kava powder](https://amzn.to/4rRCeHs) - $20.** An alternative kickback substance that does not have the same GAB-B receptor binding as alcohol, so does not cause hangovers.
+{{< thing-thumb "media/things/kava-powder.webp" >}} **[Kava powder](https://amzn.to/4rRCeHs) - $20.** An alternative kickback substance that does not have the same GAB-B receptor binding as alcohol, so does not cause hangovers.
 
 {{< thing-thumb "media/things/heated-japanese-kotatsu-table.webp" >}} **[Heated Japanese Kotatsu Table](https://www.amazon.co.jp/-/en/2017-Alpi-68140011/dp/B0756YH2PM) + [300W Adapter](https://amzn.to/3AflFvx) - $200.** Imagine a table with a heater inside and a comforter around it, but a flat surface to work on. It's incredibly warm and cozy, especially in the winter. Takes a few weeks to ship from Japan, but is totally worth it.
 
@@ -170,7 +172,7 @@ I also have an iPad Air + [Tablet Sleeve](https://amzn.to/3UXD3yr) for notes and
 
 {{< thing-thumb "media/things/under-the-door-tool.webp" >}} **[Under the Door Tool](https://lockpicktools.com/under-the-door-tool/) - $35.** Open any door. Useful to retrofit with a hook from a clotheshanger so it works on all handles.
 
-**[UV Coverage Mirror](https://amzn.to/4itKrNS) - $40.** Use to see where UV damage on your skin is (only if you have light skin) and if you applied sunscreen well enough.
+{{< thing-thumb "media/things/uv-coverage-mirror.webp" >}} **[UV Coverage Mirror](https://amzn.to/4itKrNS) - $40.** Use to see where UV damage on your skin is (only if you have light skin) and if you applied sunscreen well enough.
 
 My favorite board games are [Decrypto](https://amzn.to/3uAHQ04) (a word game that's about communication, that's way deeper than Codenames), Smallworld (vaguely like Risk, but way more dynamic and fun), [Cascadia](https://amzn.to/48j0eIL) (a surprisingly complex wildlife placing game), and Hanabi (team communication game). Fort is also great. I've been recommended Paleo, Terraforming Mars, Forbidden Desert, and 7 Wonders but haven't tried them.
 
@@ -178,17 +180,17 @@ My favorite board games are [Decrypto](https://amzn.to/3uAHQ04) (a word game tha
 
 **[Vogmask Face Masks](https://www.vogmask.com/) - $20**. [Aaron Collins independently tested](https://docs.google.com/spreadsheets/d/1M0mdNLpTWEGcluK6hh5LjjcFixwmOG853Ff45d3O-L0/edit#gid=1976839763) thousands of face masks for filtration and comfort, and Vogmask is the best filtering cloth mask by a huge margin. Designed by burners for the Burning Man dust, it also maintains high filtration for a few washes. I used to recommend the Enro but it did very poorly on this independent testing. I use it in any place with asbestos risk as well; it's not a cure-all but it's better than any other mask for that.
 
-**[Lactose Intolerance Fart Stopping Underwear](https://amzn.to/42Nkm5O) or [Shreddies](https://www.shreddiesusa.com/products/mens-activated-carbon-hipster-underwear) - $50**. These make lactose intolerance farts way less intense for others around me, but I found that the separate filters are more effective than the built-in filters. The Shreddies have a custom pocket so I can remove the filter when I wash it. I recommend to wear another pair of underwear inside so you don't dirty the filters.
+{{< thing-thumb "media/things/lactose-intolerance-fart-stopping-underwear.webp" >}} **[Lactose Intolerance Fart Stopping Underwear](https://amzn.to/42Nkm5O) or [Shreddies](https://www.shreddiesusa.com/products/mens-activated-carbon-hipster-underwear) - $50**. These make lactose intolerance farts way less intense for others around me, but I found that the separate filters are more effective than the built-in filters. The Shreddies have a custom pocket so I can remove the filter when I wash it. I recommend to wear another pair of underwear inside so you don't dirty the filters.
 
-**[Prescription Glasses](https://amzn.to/3Xs1vvp) - $25 for 3 or EyeBuyDirect for $20 each**: Turns out you can get prescription glasses (and sunglasses) super cheap on Amazon. These are a good fit for my slightly slimmer face. After my prescription became more complicated, I switched to EyeBuyDirect.
+{{< thing-thumb "media/things/prescription-glasses.webp" >}} **[Prescription Glasses](https://amzn.to/3Xs1vvp) - $25 for 3 or EyeBuyDirect for $20 each**: Turns out you can get prescription glasses (and sunglasses) super cheap on Amazon. These are a good fit for my slightly slimmer face. After my prescription became more complicated, I switched to EyeBuyDirect.
 
 {{< thing-thumb "media/things/elastic-laces.webp" >}} **[Elastic Laces](https://amzn.to/48OohBE) - $10 for 2 pairs**: These make it really easy to take off and put on shoes, and look identical to normal laces. Lifesaver for my sneakers.
 
-**[Carsickness Glasses](https://amzn.to/46CyDSt) - $15**. These look ridiculous and alien-like but it's the only thing that works for two of my friends (and half of Tiktok apparently) swear that it works for bumpy car rides and carsickness, by aligning your sense of motion to your eyes.
+{{< thing-thumb "media/things/carsickness-glasses.webp" >}} **[Carsickness Glasses](https://amzn.to/46CyDSt) - $15**. These look ridiculous and alien-like but it's the only thing that works for two of my friends (and half of Tiktok apparently) swear that it works for bumpy car rides and carsickness, by aligning your sense of motion to your eyes.
 
-**[Shirt Stays](https://amzn.to/3N23Ckf) - $13.** Connect your dress shirt to your socks. Critical for formal dress shirts for me, to avoid it bunching up and look bad.
+{{< thing-thumb "media/things/shirt-stays.webp" >}} **[Shirt Stays](https://amzn.to/3N23Ckf) - $13.** Connect your dress shirt to your socks. Critical for formal dress shirts for me, to avoid it bunching up and look bad.
 
-**[Neck Gaiter](https://amzn.to/3SBFK8e) - $15.** Tighter and smaller than a scarf, super soft, and critical in cold weather.
+{{< thing-thumb "media/things/neck-gaiter.webp" >}} **[Neck Gaiter](https://amzn.to/3SBFK8e) - $15.** Tighter and smaller than a scarf, super soft, and critical in cold weather.
 
 Favorite brands include ASOS Collusion, AliExpress finds, and Emma Atterbury's hats.
 
@@ -230,13 +232,13 @@ I have various smaller bash settings, brew packages, and Chrome experimental fla
 
 {{< thing-thumb "media/things/32gb-ddr5-ram.webp" >}} **[32GB DDR5 RAM](https://amzn.to/41ISugm) - $80.** Standard RAM.
 
-**[Mini ITX Motherboard](https://amzn.to/3GWQ7OL) - $200.** This is what will determine if you have a small (ITX), medium (ATX) or big PC.
+{{< thing-thumb "media/things/mini-itx-motherboard.webp" >}} **[Mini ITX Motherboard](https://amzn.to/3GWQ7OL) - $200.** This is what will determine if you have a small (ITX), medium (ATX) or big PC.
 
 {{< thing-thumb "media/things/sf750-power-supply.webp" >}} **[SF750 Power Supply](https://amzn.to/41ovLXd) - $165.** Enough to comfortably run a high end GPU with everything else.
 
-**[i5 12400F IBM CPU](https://amzn.to/3MXDiI3) - $160.** You are optimizing for heat; the bigger and later gen CPUs run hotter, and this is extremely fast, better than lower tier i7s, and doesn't need any extra cooling.
+{{< thing-thumb "media/things/i5-12400f-ibm-cpu.webp" >}} **[i5 12400F IBM CPU](https://amzn.to/3MXDiI3) - $160.** You are optimizing for heat; the bigger and later gen CPUs run hotter, and this is extremely fast, better than lower tier i7s, and doesn't need any extra cooling.
 
-**[2TB NVMe](https://amzn.to/3LkgG3j) - $140.** Fast and cheap SSD that directly attaches to your motherboard.
+{{< thing-thumb "media/things/2tb-nvme.webp" >}} **[2TB NVMe](https://amzn.to/3LkgG3j) - $140.** Fast and cheap SSD that directly attaches to your motherboard.
 
 I also use a 4070 Super and a Dan A4 Case. [Build video and more detailed part breakdowns here](https://docs.google.com/document/d/1eNvCDBKa5C32xioyYf02mZgIgCG_GFZHWnw0rGWRPzs/edit).
 
@@ -244,16 +246,16 @@ I also use a 4070 Super and a Dan A4 Case. [Build video and more detailed part b
 
 These are things I've stopped myself from buying so far, but they seem intriguing...
 
-**[Space Saver Compression Bags](https://amzn.to/3CfC44b) - $13**. These bags have a one way vent when you compress them, so are useful to tightly pack clothes in suitcases. Good gift for people who travel a lot.
+{{< thing-thumb "media/things/space-saver-compression-bags.webp" >}} **[Space Saver Compression Bags](https://amzn.to/3CfC44b) - $13**. These bags have a one way vent when you compress them, so are useful to tightly pack clothes in suitcases. Good gift for people who travel a lot.
 
 # Bad Things
 These did not work for me.
 
 {{< thing-thumb "media/things/hair-clipper-with-a-vacuum.webp" >}} **[Hair Clipper with a Vacuum](https://amzn.to/43s9ngi) - $40**. I hate cleaning the sink every time I shave. Recommended by [this post](https://forum.effectivealtruism.org/posts/BnnDRy2yFzJqJ4Mvz/things-i-recommend-you-buy-and-use). It only vacuumed 30% of hair for me, was useless.
 
-**[Vibrating Electric Toothbrush](https://amzn.to/3P1b7Jc) - $20**. Lasts for 180 brushes per AA, doesn't require traveling with a bulky toothbrush charger. Did not rotate like Oral-B, vibrated instead, which was more uncomfortable and not useful for cleaning.
+{{< thing-thumb "media/things/vibrating-electric-toothbrush.webp" >}} **[Vibrating Electric Toothbrush](https://amzn.to/3P1b7Jc) - $20**. Lasts for 180 brushes per AA, doesn't require traveling with a bulky toothbrush charger. Did not rotate like Oral-B, vibrated instead, which was more uncomfortable and not useful for cleaning.
 
-**[Spiderman Webshooters](https://www.jlaservideo.com/webshooter) - -$30**. Magnetically grab your keys from your couch (after aimming poorly 4 times). Completely impractical but fun gift.
+{{< thing-thumb "media/things/spiderman-webshooters.webp" >}} **[Spiderman Webshooters](https://www.jlaservideo.com/webshooter) - -$30**. Magnetically grab your keys from your couch (after aimming poorly 4 times). Completely impractical but fun gift.
 
 **[Pop-up Wallet with RFID Shielding](https://hacksmith.store/en-us/products/the-smith-wallet) - $42**. Click a button, and up to 6 cards pop up in order. Pretty nifty (unfortunately I carry a lot of weird stuff in my wallet like earplugs etc so I don't use it).
 
