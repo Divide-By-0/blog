@@ -611,14 +611,3 @@ article p > .thing-thumb {
     border-radius: 0.375rem;
     background: #f8f7f3;
 }
-
-article p > .thing-thumb-glyph {
-    display: grid;
-    place-items: center;
-    font-size: 1.3rem;
-    line-height: 1;
-}
-
-.thing-thumb-glyph::before {
-    content: attr(data-glyph);
-}

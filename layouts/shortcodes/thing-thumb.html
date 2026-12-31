@@ -1,5 +1,1 @@
-{{- if .IsNamedParams -}}
-  <span class="thing-thumb thing-thumb-glyph" data-glyph="{{ .Get "glyph" }}" aria-hidden="true"></span>
-{{- else -}}
-  <img class="thing-thumb" src="{{ .Get 0 | relURL }}" alt="" width="48" height="48" loading="lazy" decoding="async">
-{{- end -}}
+<img class="thing-thumb" src="{{ .Get 0 | relURL }}" alt="" width="48" height="48" loading="lazy" decoding="async">
